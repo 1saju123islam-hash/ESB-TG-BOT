@@ -1,18 +1,18 @@
 {
   "botInfo": {
-    "name": "ESB BOT",
+    "name": "👰🏻🎀",
     "prefix": "/",
-    "token": "YOUR-BOT-TOKEN",
+    "token": "8846740288:AAEhiMTkls1HA7-N4AJfHCsi2q7f_M2vibo",
     "timezone": "Asia/Dhaka",
     "usePrefix": true
   },
   "ownerInfo": {
     "owner": {
-      "name": "Owner",
-      "id": "YOUR-TG-ID"
+      "name": "𓏧ᥫ᭡‼ ️Ꭾʀɪ፝֟ɴᴄᴇᥫ᭡𓍯𓂃",
+      "id": "8809385256"
     },
     "botAdmins": [
-      "YOUR-TG-ID"
+      "8809385256"
     ]
   },
   "settings": {
@@ -42,13 +42,13 @@
     },
     "adminReactionUnsend": {
       "enabled": true,
-      "emoji": "👍"
+      "emoji": "😡"
     },
     "botStartNotification": {
-      "enabled": false,
+      "enabled": true,
       "sendToAdmins": true,
       "sendToThreads": false,
-      "threadIds": []
+      "threadIds": [8809385256]
     },
     "logLevel": "info",
     "language": "en",
